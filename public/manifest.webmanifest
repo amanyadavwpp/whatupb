@@ -1,0 +1,14 @@
+{
+  "name": "FlashChat — rooms by code",
+  "short_name": "FlashChat",
+  "description": "WhatsApp-style chat with no login. Join by code.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111b21",
+  "theme_color": "#00a884",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icon.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
